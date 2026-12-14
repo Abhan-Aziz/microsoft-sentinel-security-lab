@@ -65,8 +65,8 @@ KQL queries used in this project were developed with the assistance of learning 
 ```Kusto
 SecurityEvent
 | where TimeGenerated > ago(30d)
-| project TimeGenerated, Account, Computer, IpAddress
-| order by TimeGenerated desc
+| summarize EventCount = count() by EventID
+| order by EventID desc
 ```
 
 ### Failed Windows Logon Attempts
@@ -74,9 +74,10 @@ SecurityEvent
 
 ```Kusto
 SecurityEvent
+| where EventID == 4625
 | where TimeGenerated > ago(1h)
-| summarize EventCount = count() by EventID
-| order by EventID desc
+| project TimeGenerated, Account, Computer, IpAddress
+| order by TimeGenerated desc
 ```
 
 
