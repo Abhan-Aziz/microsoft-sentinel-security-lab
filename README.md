@@ -26,13 +26,13 @@ For a more detailed explanation, see architecture.md
 
 ### Azure Resource Deployment
 
-The foundational Azure resources were deployed in the UAE North region:
-Resource Group: RG-SOC-Lab
-Log Analytics Workspace: LAW-SOC-Lab
-Microsoft Sentinel: Connected to the Log Analytics workspace
-Virtual Machine: VMSOCWindows
-The monitored virtual machine was deployed without a public IP address.
-See Azure Resources Documentation.
+The foundational Azure resources were deployed in the UAE North region:<br>
+Resource Group: RG-SOC-Lab<br>
+Log Analytics Workspace: LAW-SOC-Lab<br>
+Microsoft Sentinel: Connected to the Log Analytics workspace<br>
+Virtual Machine: VMSOCWindows<br>
+The monitored virtual machine was deployed without a public IP address.<br>
+See Azure Resources Documentation.<br>
 
 ### Monitoring and Telemetry Collection
 
