@@ -32,7 +32,8 @@ Log Analytics Workspace: LAW-SOC-Lab<br>
 Microsoft Sentinel: Connected to the Log Analytics workspace<br>
 Virtual Machine: VMSOCWindows<br>
 The monitored virtual machine was deployed without a public IP address.<br>
-See Azure Resources Documentation.<br>
+
+See {Azure resources documentation](deployment/azure-resources.md).
 
 ### Monitoring and Telemetry Collection
 
