@@ -20,7 +20,7 @@ The lab uses a Windows Server virtual machine as the monitored endpoint. Windows
 
 Microsoft Sentinel is connected to the workspace and uses the collected security data for monitoring, detection and incident investigation.
 
-For a more detailed explanation, see architecture.md 
+For a more detailed explanation, see [Architecture Documentation](architecture/architecture.md).
 
 ## Implementation
 
