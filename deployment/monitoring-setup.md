@@ -76,7 +76,7 @@ SecurityEvent
 SecurityEvent
 | where EventID == 4625
 | where TimeGenerated > ago(1h)
-| project TimeGenerated, Account, Computer, IpAddress
+| summarize EventCount = count
 | order by TimeGenerated desc
 ```
 
