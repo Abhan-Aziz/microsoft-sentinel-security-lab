@@ -63,6 +63,14 @@ KQL queries used in this project were developed with the assistance of learning 
 ### Failed Windows Logon Attempts
 **Purpose:** Identify failed logon attempts (Event ID 4625) and retrieve relevant details such as the account, computer, timestamp and source IP address.
 
+```Kusto
+SecurityEvent
+| where EventID == 4625
+| where TimeGenerated > ago(1h)
+| project TimeGenerated, Account, Computer, IpAddress
+| order by TimeGenerated desc
+```
+
 
 
 
