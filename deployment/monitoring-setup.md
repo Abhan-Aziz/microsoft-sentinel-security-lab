@@ -74,10 +74,9 @@ SecurityEvent
 
 ```Kusto
 SecurityEvent
-| where EventID == 4625
 | where TimeGenerated > ago(1h)
-| summarize EventCount = count
-| order by TimeGenerated desc
+| summarize EventCount = count() by EventID
+| order by EventID desc
 ```
 
 
