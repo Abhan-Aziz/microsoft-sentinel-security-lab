@@ -60,6 +60,16 @@ This helps identify repeated authentication failures that may indicate suspiciou
 ## KQL Queries
 KQL queries used in this project were developed with the assistance of learning resources and AI guidance. I do not claim to know to write KQL queries with high proficiency, nor do i claim to have come up with these queries all on my own. This is simply a learning step. I used these queries to explore Windows security events, investigate failed logon attempts and configure detection logic in Microsoft Sentinel. This project helped me gain practical exposure to KQL and understand how it can be used for security monitoring and investigation.
 
+### Telemetry Collection
+**Purpose:** Overview of all Windows events collected within the workspace
+```Kusto
+SecurityEvent
+| where EventID == 4625
+| where TimeGenerated > ago(1h)
+| project TimeGenerated, Account, Computer, IpAddress
+| order by TimeGenerated desc
+```
+
 ### Failed Windows Logon Attempts
 **Purpose:** Identify failed logon attempts (Event ID 4625) and retrieve relevant details such as the account, computer, timestamp and source IP address. Sorted in descending order according to the time generated to show the latest entry first.
 
@@ -70,7 +80,7 @@ SecurityEvent
 | project TimeGenerated, Account, Computer, IpAddress
 | order by TimeGenerated desc
 ```
-### Process Creation Events
+
 
 
 
