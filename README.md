@@ -33,7 +33,7 @@ Microsoft Sentinel: Connected to the Log Analytics workspace<br>
 Virtual Machine: VMSOCWindows<br>
 The monitored virtual machine was deployed without a public IP address.<br>
 
-See {Azure resources documentation](deployment/azure-resources.md).
+See [Azure resources documentation](deployment/azure-resources.md).
 
 ### Monitoring and Telemetry Collection
 
@@ -43,7 +43,7 @@ The associated data connector was configured to collect security events from the
 
 Windows Security events were subsequently made available in the Log Analytics workspace through the Azure Monitor Agent.
 
-See Monitoring and Detection Setup.
+See [Monitoring and Detection setup](deployment/monitoring-setup.md).
 
 ### Security Event Investigation
 
