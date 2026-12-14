@@ -61,7 +61,7 @@ This helps identify repeated authentication failures that may indicate suspiciou
 KQL queries used in this project were developed with the assistance of learning resources and AI guidance. I do not claim to know to write KQL queries with high proficiency, nor do i claim to have come up with these queries all on my own. This is simply a learning step. I used these queries to explore Windows security events, investigate failed logon attempts and configure detection logic in Microsoft Sentinel. This project helped me gain practical exposure to KQL and understand how it can be used for security monitoring and investigation.
 
 ### Failed Windows Logon Attempts
-**Purpose:** Identify failed logon attempts (Event ID 4625) and retrieve relevant details such as the account, computer, timestamp and source IP address.
+**Purpose:** Identify failed logon attempts (Event ID 4625) and retrieve relevant details such as the account, computer, timestamp and source IP address. Sorted in descending order according to the time generated to 
 
 ```Kusto
 SecurityEvent
