@@ -45,6 +45,8 @@ Microsoft Sentinel analytics rules allow security events to be monitored for spe
 
 The rule uses Event ID 4625 from the SecurityEvent table to identify failed authentication attempts.
 
+![Azure Resource Group](../Screenshots/IncidentInvestigationDetails.png)
+
 ### Configuration
 The analytics rule was configured with Medium severity and scheduled to run every 5 minutes, checking the previous 5 minutes of security events. It uses the `Credential Access - T1110 Brute force` tactic within the MITRE ATT&CK setting.
 
