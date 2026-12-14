@@ -40,6 +40,23 @@ A KQL query within the Microsoft Sentinel Logs was run to investigate the event 
 
 ![Azure Resource Group](../Screenshots/FailedLogonInvestigation.png)
 
+## Analytics Rule
+Microsoft Sentinel analytics rules allow security events to be monitored for specific patterns of activity. In this lab, I created a scheduled analytics rule named `MultipleFailedWindowsLogons` to identify repeated failed Windows logon attempts.
+
+The rule uses Event ID 4625 from the SecurityEvent table to identify failed authentication attempts.
+
+### Configuration
+The analytics rule was configured with Medium severity and scheduled to run every 5 minutes, checking the previous 5 minutes of security events. It uses the `Credential Access - T1110 Brute force` tactic within the MITRE ATT&CK setting.
+
+The rule was configured to generate an alert when the query returned at least one result.
+
+### Detection Threshold 
+A detection threshold was configured to identify repeated failed logon attempts. The rule looks for 5 or more failed logon attempts associated with the same account within a 5-minute period.
+
+This helps identify repeated authentication failures that may indicate suspicious login activity.
+
+![Azure Resource Group](../Screenshots/DetectionThreshold.png)
+
 ## KQL Queries
 
-## Analytics Rule
+
