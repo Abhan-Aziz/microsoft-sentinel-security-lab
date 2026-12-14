@@ -79,6 +79,15 @@ SecurityEvent
 | project TimeGenerated, Account, Computer, IpAddress
 | order by TimeGenerated desc
 ```
+### Failed Logon Detection Query
+**Purpose:** Count failed logon attempts by account within five-minute intervals to identify repeated authentication failures.
+
+```Kusto
+SecurityEvent
+| where EventID == 4625
+| summarize FailedAttempts = count() by Account, bin(TimeGenerated, 5m)
+| where FailedAttempts >= 5
+```
 
 
 
