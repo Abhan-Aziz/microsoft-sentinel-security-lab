@@ -59,6 +59,24 @@ This helps identify repeated authentication failures that may indicate suspiciou
 
 ![Azure Resource Group](../Screenshots/DetectionThreshold.png)
 
+### Steps taken to create the analytics rule
+1. Open Microsoft Sentinel.
+2. Select your Sentinel workspace.
+3. In the left navigation, select Analytics.
+4. Select + Create.
+5. Select Scheduled query rule.
+6. For MITRE ATT&CK, the relevant mapping is:<br>
+- Tactic: Credential Access<br>
+- Technique: T1110 – Brute Force<br>
+7. Paste the detection threshold query
+8. Run query every - 5 mins<br> 
+Lookup data from the last - 5 mins<br>
+9. Under *Alert threshold*
+  - Generate alert when number of query results - Is greater than
+  - Number of events - 0
+10. Enable *Create incidents from alerts triggered by this analytics rule*.
+11. Review and Create
+
 ## KQL Queries
 KQL queries used in this project were developed with the assistance of learning resources and AI guidance. I do not claim to know to write KQL queries with high proficiency, nor do i claim to have come up with these queries all on my own. This is simply a learning step. I used these queries to explore Windows security events, investigate failed logon attempts and configure detection logic in Microsoft Sentinel. This project helped me gain practical exposure to KQL and understand how it can be used for security monitoring and investigation.
 
