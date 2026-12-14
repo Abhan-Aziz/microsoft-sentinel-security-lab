@@ -64,8 +64,7 @@ KQL queries used in this project were developed with the assistance of learning 
 **Purpose:** Overview of all Windows events collected within the workspace
 ```Kusto
 SecurityEvent
-| where EventID == 4625
-| where TimeGenerated > ago(1h)
+| where TimeGenerated > ago(30d)
 | project TimeGenerated, Account, Computer, IpAddress
 | order by TimeGenerated desc
 ```
